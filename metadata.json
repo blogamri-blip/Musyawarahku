@@ -1,0 +1,6 @@
+{
+  "name": "MusyawarahKu",
+  "description": "Aplikasi catatan musyawarah offline dengan poin keputusan, daftar hadir, ekspor PDF, kirim WhatsApp, CRUD anggota, dan sinkronisasi Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
